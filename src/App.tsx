@@ -335,15 +335,15 @@ export default function App() {
                 </div>
                 <div className="p-8">
                   <pre className="text-[#A3B8CC] font-mono text-sm leading-8 whitespace-pre-wrap overflow-x-auto">
-                    <span className="text-[#E67E22]">{"{"}</span>
-                    <span className="text-[#89CA78]">"agent_id"</span>: <span className="text-[#D2A8FF]">"c-492"</span>,
-                    <span className="text-[#89CA78]">"state"</span>: <span className="text-[#E67E22]">{"{"}</span>
-                    <span className="text-[#89CA78]">"health"</span>: <span className="text-[#D19A66]">12</span>,
-                    <span className="text-[#89CA78]">"wallet"</span>: <span className="text-[#D19A66]">0.5</span>
-                    <span className="text-[#E67E22]">{"}"}</span>,
-                    <span className="text-[#89CA78]">"intent_str"</span>: <span className="text-[#E5C07B]">"I am starving. I cannot afford sustenance. I must survive."</span>,
-                    <span className="text-[#89CA78]">"actionCode"</span>: <span className="text-[#E06C75]">"STEAL"</span>,
-                    <span className="text-[#89CA78]">"target"</span>: <span className="text-[#D2A8FF]">"asset_vault_9"</span>
+                    <span className="text-[#E67E22]">{"{"}</span>{"\n"}
+                    {"  "}<span className="text-[#89CA78]">"agent_id"</span>: <span className="text-[#D2A8FF]">"c-492"</span>,{"\n"}
+                    {"  "}<span className="text-[#89CA78]">"state"</span>: <span className="text-[#E67E22]">{"{"}</span>{"\n"}
+                    {"    "}<span className="text-[#89CA78]">"health"</span>: <span className="text-[#D19A66]">12</span>,{"\n"}
+                    {"    "}<span className="text-[#89CA78]">"wallet"</span>: <span className="text-[#D19A66]">0.5</span>{"\n"}
+                    {"  "}<span className="text-[#E67E22]">{"}"}</span>,{"\n"}
+                    {"  "}<span className="text-[#89CA78]">"intent_str"</span>: <span className="text-[#E5C07B]">"I am starving. I cannot afford sustenance. I must survive."</span>,{"\n"}
+                    {"  "}<span className="text-[#89CA78]">"actionCode"</span>: <span className="text-[#E06C75]">"STEAL"</span>,{"\n"}
+                    {"  "}<span className="text-[#89CA78]">"target"</span>: <span className="text-[#D2A8FF]">"asset_vault_9"</span>{"\n"}
                     <span className="text-[#E67E22]">{"}"}</span>
                   </pre>
                 </div>
@@ -361,21 +361,21 @@ export default function App() {
                 </div>
                 <div className="p-8">
                   <pre className="text-[#A3B8CC] font-mono text-sm leading-8 whitespace-pre-wrap overflow-x-auto">
-                    <span className="text-[#C678DD]">function</span> <span className="text-[#61AFEF]">resolveAction</span>(agent: Agent, action: Action) {"{"}
-                    <span className="text-[#5C6370] italic">// Strict execution layer bypassing cognitive intent</span>
-                    <span className="text-[#C678DD]">if</span> (action.type === <span className="text-[#98C379]">'STEAL'</span>) {"{"}
-                    <span className="text-[#C678DD]">const</span> success = <span className="text-[#E5C07B]">Math</span>.random() {">"} <span className="text-[#D19A66]">0.8</span>;
-                    <span className="text-[#C678DD]">if</span> (!success) {"{"}
-                    agent.health -= <span className="text-[#D19A66]">2</span>;
-                    agent.cortisol += <span className="text-[#D19A66]">10</span>;
-                    <span className="text-[#5C6370] italic">// RAG Intervention Triggered for next prompt pass</span>
-                    <span className="text-[#61AFEF]">dispatchPhysicsEvent</span>(agent.id, <span className="text-[#98C379]">'ARREST_TRAUMA'</span>);
-                    {"}"} <span className="text-[#C678DD]">else</span> {"{"}
-                    <span className="text-[#C678DD]">const</span> loot = <span className="text-[#E5C07B]">Math</span>.min(vault.reserves, <span className="text-[#D19A66]">50</span>);
-                    agent.wallet += loot;
-                    <span className="text-[#61AFEF]">clampDelta</span>(agent.wallet, <span className="text-[#D19A66]">0</span>, MAX_WALLET);
-                    {"}"}
-                    {"}"}
+                    <span className="text-[#C678DD]">function</span> <span className="text-[#61AFEF]">resolveAction</span>(agent: Agent, action: Action) {"{"}{"\n"}
+                    {"  "}<span className="text-[#5C6370] italic">// Strict execution layer bypassing cognitive intent</span>{"\n"}
+                    {"  "}<span className="text-[#C678DD]">if</span> (action.type === <span className="text-[#98C379]">'STEAL'</span>) {"{"}{"\n"}
+                    {"    "}<span className="text-[#C678DD]">const</span> success = <span className="text-[#E5C07B]">Math</span>.random() {">"} <span className="text-[#D19A66]">0.8</span>;{"\n"}
+                    {"    "}<span className="text-[#C678DD]">if</span> (!success) {"{"}{"\n"}
+                    {"      "}agent.health -= <span className="text-[#D19A66]">2</span>;{"\n"}
+                    {"      "}agent.cortisol += <span className="text-[#D19A66]">10</span>;{"\n"}
+                    {"      "}<span className="text-[#5C6370] italic">// RAG Intervention Triggered for next prompt pass</span>{"\n"}
+                    {"      "}<span className="text-[#61AFEF]">dispatchPhysicsEvent</span>(agent.id, <span className="text-[#98C379]">'ARREST_TRAUMA'</span>);{"\n"}
+                    {"    "}{"}"} <span className="text-[#C678DD]">else</span> {"{"}{"\n"}
+                    {"      "}<span className="text-[#C678DD]">const</span> loot = <span className="text-[#E5C07B]">Math</span>.min(vault.reserves, <span className="text-[#D19A66]">50</span>);{"\n"}
+                    {"      "}agent.wallet += loot;{"\n"}
+                    {"      "}<span className="text-[#61AFEF]">clampDelta</span>(agent.wallet, <span className="text-[#D19A66]">0</span>, MAX_WALLET);{"\n"}
+                    {"    "}{"}"}{"\n"}
+                    {"  "}{"}"}{"\n"}
                     {"}"}
                   </pre>
                 </div>
